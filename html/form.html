@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Book Campus Visit | Atlanta College</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../css/form.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">Atlanta College</div>
+    <ul class="nav-links">
+      <li><a href="home.html">Home</a></li>
+      <li><a href="courses.html">Courses</a></li>
+      <li><a href="campus-visit.html" class="active">Campus Visit</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- FORM SECTION -->
+  <section class="visit-form-section">
+    <div class="form-container">
+      <h1>Book a Campus Visit</h1>
+      <p>Schedule your visit and explore our campus personally</p>
+
+      <form id="visitForm">
+        <div class="input-group">
+          <label>Full Name</label>
+          <input type="text" required placeholder="Enter your name">
+        </div>
+
+        <div class="input-group">
+          <label>Email Address</label>
+          <input type="email" required placeholder="Enter your email">
+        </div>
+
+        <div class="input-group">
+          <label>Phone Number</label>
+          <input type="tel" required placeholder="Enter your mobile number">
+        </div>
+
+        <div class="input-group">
+          <label>Interested Course</label>
+          <select required>
+            <option value="">Select Course</option>
+            <option>BCA</option>
+            <option>BBA</option>
+            <option>B.Com</option>
+            <option>M.Com</option>
+            <option>B.Sc Nursing</option>
+            <option>GNM</option>
+            <option>ANM</option>
+          </select>
+        </div>
+
+        <div class="input-group">
+          <label>Preferred Visit Date</label>
+          <input type="date" required>
+        </div>
+
+        <div class="input-group">
+          <label>Preferred Time</label>
+          <select required>
+            <option value="">Select Time</option>
+            <option>10:00 AM - 12:00 PM</option>
+            <option>12:00 PM - 02:00 PM</option>
+            <option>02:00 PM - 04:00 PM</option>
+          </select>
+        </div>
+
+        <div class="input-group full">
+          <label>Message (Optional)</label>
+          <textarea rows="4" placeholder="Any special request or query"></textarea>
+        </div>
+
+        <button type="submit" class="submit-btn">
+          Confirm Campus Visit
+        </button>
+
+        <p class="form-note">
+          Our team will contact you to confirm your visit.
+        </p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© 2025 Atlanta College. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
